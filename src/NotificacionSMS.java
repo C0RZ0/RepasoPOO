@@ -3,8 +3,9 @@ public class NotificacionSMS extends Notificacion{
     protected NotificacionSMS(String receptorNotificacion){
         super(receptorNotificacion);
     }
+
     @Override
-    public void enviarMensaje(String mensaje){
-        System.out.println("Se envio el mensaje \"" + mensaje + "\"por correo a: " + receptorNotificacion);
+    protected String getTipoCanal(){
+        return "SMS";
     }
 }
