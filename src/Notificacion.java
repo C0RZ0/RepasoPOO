@@ -8,5 +8,9 @@ public abstract class Notificacion {
         this.receptorNotificacion = receptorNotificacion;
     }
 
-    public abstract void enviarMensaje(String mensaje);
+    protected abstract String getTipoCanal();
+
+    public void enviarMensaje(String mensaje){
+        System.out.println("Se envio el mensaje \"" + mensaje + "\"por " + getTipoCanal() + " a: " + receptorNotificacion);
+    }
 }
